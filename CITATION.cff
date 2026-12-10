@@ -10,4 +10,4 @@ type: software
 authors:
   - given-names: Aleksandar
     family-names: Ivanov
-repository-code: 'https://github.com/Maimunar/feature-model-visualizer'
+repository-code: 'https://github.com/compoddev/feature-model-visualizer'

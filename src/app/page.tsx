@@ -33,7 +33,7 @@ export default function Home() {
 const Footer = () => (
   <footer className="text-center p-4 h-8 grow-0">
     Created by Aleksandar Ivanov. You can find me on{" "}
-    <a className="text-purple-400" href="https://github.com/Maimunar">
+    <a className="text-purple-400" href="https://github.com/compoddev">
       GitHub
     </a>
     !
